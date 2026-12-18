@@ -1,9 +1,9 @@
 using System.Globalization;
 using System.Windows;
 using System.Windows.Media;
-using static AIGame.Game.Palette;
+using static Arkanoid.Game.Palette;
 
-namespace AIGame.Game;
+namespace Arkanoid.Game;
 
 /// <summary>Отрисовка в стиле synthwave: закат, неоновая сетка, светящиеся кубики и частицы.</summary>
 public sealed partial class GameView

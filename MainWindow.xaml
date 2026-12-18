@@ -1,7 +1,7 @@
-﻿<Window x:Class="AIGame.MainWindow"
+﻿<Window x:Class="Arkanoid.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:game="clr-namespace:AIGame.Game"
+        xmlns:game="clr-namespace:Arkanoid.Game"
         Title="Neon Breaker" Width="1000" Height="800" MinWidth="500" MinHeight="420"
         Background="#05010F" WindowStartupLocation="CenterScreen">
     <Viewbox Stretch="Uniform">

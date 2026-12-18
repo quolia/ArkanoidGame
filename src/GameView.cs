@@ -3,7 +3,7 @@ using System.Windows;
 using System.Windows.Input;
 using System.Windows.Media;
 
-namespace AIGame.Game;
+namespace Arkanoid.Game;
 
 /// <summary>Игровое поле: цикл, ввод, физика и состояние игры. Отрисовка — в GameView.Render.cs.</summary>
 public sealed partial class GameView : FrameworkElement

@@ -1,6 +1,6 @@
 ﻿using System.Windows;
 
-namespace AIGame;
+namespace Arkanoid;
 
 public partial class MainWindow : Window
 {

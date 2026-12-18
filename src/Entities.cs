@@ -1,7 +1,7 @@
 using System.Windows;
 using System.Windows.Media;
 
-namespace AIGame.Game;
+namespace Arkanoid.Game;
 
 public sealed class Ball
 {

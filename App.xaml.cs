@@ -2,7 +2,7 @@
 using System.Data;
 using System.Windows;
 
-namespace AIGame;
+namespace Arkanoid;
 
 /// <summary>
 /// Interaction logic for App.xaml

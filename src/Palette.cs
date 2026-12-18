@@ -1,7 +1,7 @@
 using System.Windows;
 using System.Windows.Media;
 
-namespace AIGame.Game;
+namespace Arkanoid.Game;
 
 /// <summary>Цвета и кэш замороженных кистей.</summary>
 public static class Palette

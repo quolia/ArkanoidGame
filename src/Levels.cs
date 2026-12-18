@@ -1,6 +1,6 @@
 using System.Windows;
 
-namespace AIGame.Game;
+namespace Arkanoid.Game;
 
 /// <summary>Карты уровней: '.' — пусто, '1'..'3' — прочность кубика.</summary>
 public static class Levels

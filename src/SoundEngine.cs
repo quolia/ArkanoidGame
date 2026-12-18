@@ -1,6 +1,6 @@
 using System.Runtime.InteropServices;
 
-namespace AIGame.Game;
+namespace Arkanoid.Game;
 
 public enum Sfx { Paddle, Wall, BrickHit, BrickBreak, Launch, PowerUp, LoseLife, LevelClear, GameOver, Firework, Pause }
 
